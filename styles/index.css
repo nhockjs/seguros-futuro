@@ -1,0 +1,303 @@
+/* /////////////////////// HEADER /////////////////////// */
+
+.header__container {
+  height: 100%;
+  width: var(--containerWidth);
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__btnMenu {
+  color: var(--colorBlanco);
+  background-color: var(--colorRojizo);
+  padding: 5px;
+  line-height: 10px;
+  font-size: 10px;
+  border-radius: 10px;
+}
+
+.menu__item {
+  display: none;
+}
+
+.header__main {
+  background-color: var(--colorBlanco);
+  height: var(--headerHeight);
+  border-bottom: 2px solid var(--colorGris);
+  position: sticky;
+  top: 0px;
+  z-index: 999;
+}
+
+.header__nav {
+  display: flex;
+  gap: var(--globalGap);
+}
+
+.header__btnMenu:hover {
+  opacity: 90%;
+  cursor: pointer;
+}
+
+.header__logo {
+  height: calc(var(--headerHeight) - 15px);
+}
+
+.header__menu {
+  display: flex;
+  gap: var(--globalGap);
+  align-items: center;
+}
+
+.banner__img {
+  width: 100%;
+}
+
+.header__menu__mobile {
+  margin-top: var(--headerHeight);
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100vw;
+  background-color: var(--colorBlanco);
+  height: 20vh;
+  z-index: 88;
+  border-bottom: 2px solid var(--colorGris);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.header__menu__mobile__hidden {
+  top: -400px;
+  opacity: 0%;
+  scale: 0;
+  border-radius: 500px;
+}
+
+/* /////////////////////// BANNER /////////////////////// */
+
+.banner__main {
+  height: fit-content;
+  padding-top: var(--headerHeight);
+}
+
+.banner__text {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--globalGap) / 2);
+}
+
+.banner__titulo {
+  font-size: 3rem;
+  line-height: 3rem;
+  font-weight: 700;
+  color: var(--colorVerde);
+}
+
+.banner__keyword {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--colorMute);
+}
+
+/* /////////////////////// BENEFICIOS /////////////////////// */
+
+.beneficios__main {
+  background-color: var(--colorGris);
+  height: fit-content;
+  padding: 25px 0px;
+}
+
+.beneficios__grid {
+  display: grid;
+  gap: var(--globalGap);
+  grid-template-columns: repeat(1, 1fr);
+}
+
+.beneficio {
+  border: 1px solid var(--colorMute);
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--globalGap) / 2);
+}
+
+.beneficio img {
+  width: 50px;
+}
+
+.beneficio h3 {
+  font-size: 1rem;
+  line-height: 1rem;
+}
+
+.beenficio p {
+  color: var(--colorNegro) !important;
+}
+
+/* /////////////////////// REQUISITOS /////////////////////// */
+
+.requisitos__main {
+  background-color: var(--colorBlanco);
+  padding: 50px 0px;
+}
+.requisitos__img {
+  width: 100%;
+}
+
+.requisitos__lista {
+  padding: 20px;
+  padding-right: 0px;
+}
+
+/* /////////////////////// CALCULADORA /////////////////////// */
+
+.calculadora__main {
+  background-color: var(--colorBlanco);
+}
+
+.calculadora__img {
+  height: 400px;
+  width: 50%;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.calculadora__info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.calculadora__info .cta {
+  align-self: flex-end;
+}
+
+.calculadora__resultado {
+  background-color: var(--colorNaranja);
+  padding: 20px;
+  border-radius: 15px;
+  color: var(--colorBlanco);
+  font-size: 1.2rem;
+  margin: 10px 0px;
+}
+
+/* /////////////////////// CONTRATAR /////////////////////// */
+
+.contratar__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--colorVerde);
+  text-align: center;
+  padding: 15px;
+}
+
+.contratar__main h2,
+.contratar__main p {
+  color: var(--colorBlanco);
+}
+
+.contratar__form {
+  background-color: var(--colorBlanco);
+  padding: 25px;
+  border-radius: 15px;
+  width: 100%;
+}
+
+.contratar__cta {
+  margin-top: 10px;
+  width: 100%;
+}
+/* /////////////////////// FOOTER /////////////////////// */
+
+.footer__main {
+  background-color: var(--colorGris);
+  padding: 25px 0px;
+}
+
+.footer__info {
+  width: 100%;
+  display: flex;
+  gap: var(--globalGap);
+  justify-content: space-between;
+  margin: 25px 0px;
+  flex-direction: column;
+}
+
+.footer__info p {
+  font-size: 14px;
+  line-height: 15px;
+}
+
+.footer__info img {
+  height: 40px;
+  width: fit-content;
+}
+
+.footer_logo {
+  height: 75px;
+}
+
+.firma {
+  background-color: var(--colorNegro);
+  text-align: center;
+  color: var(--colorBlanco);
+  font-size: 10px;
+  padding: 5px;
+}
+
+/* //////////////// RESPONSIVE //////////////// */
+
+/* Tablets */
+@media (min-width: 768px) {
+  .banner__img {
+    width: 50%;
+  }
+  .beneficios__grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+  }
+  .header__btnMenu {
+    display: none;
+  }
+  .menu__item {
+    display: block;
+  }
+}
+
+/* Laptops */
+@media (min-width: 1024px) {
+  .beneficios__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .requisitos__img {
+    width: 50%;
+  }
+  .calculadora__info {
+    width: 50%;
+  }
+  .calculadora__img {
+    object-position: center;
+  }
+  .contratar__main {
+    padding: 50px 0px;
+  }
+  .contratar__form {
+    width: 700px;
+  }
+  .footer__info {
+    flex-direction: row;
+  }
+}
+
+/* Pantallas muy grandes */
+@media (min-width: 1740px) {
+}

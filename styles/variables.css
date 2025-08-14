@@ -1,0 +1,90 @@
+:root {
+  --colorNaranja: #f59f27;
+  --colorRojizo: #e74324;
+  --colorVerde: #547539;
+  --colorGris: #f5f5f5;
+  --colorMute: #989898;
+  --colorBlanco: #ffffff;
+  --colorNegro: #1e1e1e;
+
+  --headerHeight: 70px;
+  --containerWidth: calc(100vw - 100px);
+  --globalGap: 20px;
+}
+
+.verticalContainer,
+.horizontalContainer {
+  height: 100%;
+  width: var(--containerWidth);
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta {
+  background-color: var(--colorRojizo);
+  color: var(--colorBlanco);
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+.cta:hover {
+  opacity: 90%;
+  cursor: pointer;
+}
+
+.separador {
+  height: 5px;
+  width: 100px;
+  background-color: var(--colorRojizo);
+  border-radius: 25px;
+  margin: 15px 0px;
+}
+
+.form__dobleCampo {
+  display: flex;
+  gap: var(--globalGap);
+  margin: 10px 0px;
+  flex-direction: column;
+}
+
+.form__dobleCampo fieldset {
+  width: 100%;
+}
+
+/* //////////////// RESPONSIVE //////////////// */
+
+/* Tablets */
+@media (min-width: 768px) {
+  :root {
+    --containerWidth: calc(100vw - 60px);
+  }
+}
+
+/* Laptops */
+@media (min-width: 1024px) {
+  :root {
+    --containerWidth: calc(100vw - 100px);
+  }
+  .horizontalContainer {
+    flex-direction: row;
+  }
+  .form__dobleCampo {
+    flex-direction: row;
+  }
+
+  .form__dobleCampo fieldset {
+    width: 50%;
+  }
+}
+
+/* Pantallas muy grandes */
+@media (min-width: 1740px) {
+  :root {
+    --containerWidth: 50vw;
+  }
+}
