@@ -27,39 +27,58 @@
   <body>
     <header class="header__main">
       <div class="header__container">
-        <img
-          src="public/logotipo-futuro.webp"
-          alt="logo"
-          class="header__logo"
-        />
-        <nav class="header__nav">
+        <a href="#mainContent" class="skip-link"
+          ><img
+            src="public/logotipo-futuro.webp"
+            alt="Logotipo Seguros Futuro"
+            class="header__logo"
+        /></a>
+
+        <nav class="header__nav" role="navigation" aria-label="Menú principal">
           <ul class="header__menu">
-            <li class="menu__item"><a href="#beneficios">Beneficios</a></li>
-            <li class="menu__item"><a href="#requisitos">Requisitos</a></li>
-            <li class="menu__item"><a href="#precios">Precios</a></li>
-            <li><a href="#contratar" class="cta">Contratar</a></li>
+            <li class="menu__item">
+              <a href="#beneficios" tabindex="0">Beneficios</a>
+            </li>
+            <li class="menu__item">
+              <a href="#requisitos" tabindex="0">Requisitos</a>
+            </li>
+            <li class="menu__item">
+              <a href="#precios" tabindex="0">Precios</a>
+            </li>
+            <li><a href="#contratar" class="cta" tabindex="0">Contratar</a></li>
           </ul>
+
           <ul
             id="mobileMenu"
             class="header__menu__mobile header__menu__mobile__hidden"
+            aria-label="Menú móvil"
           >
-            <li><a href="#beneficios">Beneficios</a></li>
-            <li><a href="#requisitos">Requisitos</a></li>
-            <li><a href="#precios">Precios</a></li>
-            <li><a href="#contratar" class="cta">Contratar</a></li>
+            <li><a href="#beneficios" tabindex="0">Beneficios</a></li>
+            <li><a href="#requisitos" tabindex="0">Requisitos</a></li>
+            <li><a href="#precios" tabindex="0">Precios</a></li>
+            <li><a href="#contratar" class="cta" tabindex="0">Contratar</a></li>
           </ul>
-          <button class="header__btnMenu" id="btnMenu">
-            <span class="material-symbols-rounded"> menu </span>
+
+          <button
+            class="header__btnMenu"
+            id="btnMenu"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+            aria-label="Abrir menú móvil"
+            tabindex="0"
+          >
+            <span class="material-symbols-rounded">menu</span>
           </button>
         </nav>
       </div>
     </header>
-    <main class="banner__main">
+
+    <main id="mainContent" class="banner__main" role="main">
       <div class="horizontalContainer">
         <div class="banner__text">
-          <span class="banner__titulo">Tu tranquilidad asegura tu futuro </span>
+          <span class="banner__titulo">Tu tranquilidad asegura tu futuro</span>
           <h1 class="banner__keyword">Seguro de desempleo</h1>
-          <div class="separador"></div>
+          <div class="separador" role="presentation"></div>
           <p>
             Contrata el seguro de desempleo de Seguros Futuro y asegura
             ingresos, seguridad social y oportunidades laborales mientras
@@ -69,6 +88,7 @@
             href="#contratar"
             class="cta"
             aria-label="Contratar seguro de desempleo ahora"
+            tabindex="0"
             >Contratar ahora</a
           >
         </div>
@@ -79,10 +99,15 @@
         />
       </div>
     </main>
-    <section id="beneficios" class="beneficios__main">
+
+    <section
+      id="beneficios"
+      class="beneficios__main"
+      aria-labelledby="beneficiosTitle"
+    >
       <div class="verticalContainer">
-        <h2>Beneficios del seguro de desempleo</h2>
-        <div class="separador"></div>
+        <h2 id="beneficiosTitle">Beneficios del seguro de desempleo</h2>
+        <div class="separador" role="presentation"></div>
         <div class="beneficios__grid">
           <div class="beneficio">
             <img
@@ -92,7 +117,7 @@
             <h3>Ingresos desempleado</h3>
             <p>
               Puedes recibir un 80% de tu último salario cada mes, por 5 meses
-              en caso de quedar desempleado
+              en caso de quedar desempleado.
             </p>
           </div>
           <div class="beneficio">
@@ -109,12 +134,12 @@
           <div class="beneficio">
             <img
               src="/public/seguro-de-desempleo-seguridad-social.webp"
-              alt="Pago de seguridad socia durante el desempleo"
+              alt="Pago de seguridad social durante el desempleo"
             />
             <h3>Cobertura de seguridad social</h3>
             <p>
               Continuamos pagando salud y pensión durante el periodo de
-              desempleo
+              desempleo.
             </p>
           </div>
           <div class="beneficio">
@@ -125,13 +150,18 @@
             <h3>Cursos certificados</h3>
             <p>
               Accede a todos los cursos certificados de Platzi, vigente durante
-              el periodo de desempleo
+              el periodo de desempleo.
             </p>
           </div>
         </div>
       </div>
     </section>
-    <section id="requisitos" class="requisitos__main">
+
+    <section
+      id="requisitos"
+      class="requisitos__main"
+      aria-labelledby="requisitosTitle"
+    >
       <div class="horizontalContainer">
         <img
           class="requisitos__img"
@@ -139,32 +169,30 @@
           alt="Requisitos para el seguro de desempleo"
         />
         <div>
-          <h2>Requisitos del seguro de desempleo</h2>
-          <div class="separador"></div>
-          <div>
-            <p>
-              Queremos que disfrutes de la tranquilidad de saber que, pase lo
-              que pase, tendrás respaldo. Para que puedas contar con todos los
-              beneficios de este seguro, solo necesitas:
-            </p>
-            <ul class="requisitos__lista">
-              <li>Tener un contrato laboral vigente y estable.</li>
-              <li>
-                Haber estado vinculado a tu empleo actual durante al menos los
-                últimos 12 meses.
-              </li>
-              <li>
-                Contar con un salario mensual igual o inferior a $3.000.000.
-              </li>
-              <li>Estar afiliado a salud y pensión en Colombia.</li>
-            </ul>
-            <p>
-              Con estos simples pasos, estarás listo para disfrutar de ingresos
-              garantizados, acceso exclusivo a empleo de calidad, cobertura de
-              tu seguridad social y formación profesional de primer nivel en
-              caso de que enfrentes un desempleo.
-            </p>
-          </div>
+          <h2 id="requisitosTitle">Requisitos del seguro de desempleo</h2>
+          <div class="separador" role="presentation"></div>
+          <p>
+            Queremos que disfrutes de la tranquilidad de saber que, pase lo que
+            pase, tendrás respaldo. Para que puedas contar con todos los
+            beneficios de este seguro, solo necesitas:
+          </p>
+          <ul class="requisitos__lista">
+            <li>Tener un contrato laboral vigente y estable.</li>
+            <li>
+              Haber estado vinculado a tu empleo actual durante al menos los
+              últimos 12 meses.
+            </li>
+            <li>
+              Contar con un salario mensual igual o inferior a $3.000.000.
+            </li>
+            <li>Estar afiliado a salud y pensión en Colombia.</li>
+          </ul>
+          <p>
+            Con estos simples pasos, estarás listo para disfrutar de ingresos
+            garantizados, acceso exclusivo a empleo de calidad, cobertura de tu
+            seguridad social y formación profesional de primer nivel en caso de
+            que enfrentes un desempleo.
+          </p>
         </div>
       </div>
     </section>
