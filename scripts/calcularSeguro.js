@@ -24,8 +24,10 @@ function calcularSeguro(salario, antiguedad) {
 
   if (resultado) {
     resultado.innerHTML = `
-      <strong>Salario (80%):</strong> ${formatCOP(salarioDesempleado)}<br>
-      <strong>Mensualidad:</strong> ${formatCOP(valorSeguro)}
+      <strong>Salario desempleado(80%):</strong> ${formatCOP(
+        salarioDesempleado
+      )}<br>
+      <strong>Cuota de seguro:</strong> ${formatCOP(valorSeguro)}
     `;
   }
 }
